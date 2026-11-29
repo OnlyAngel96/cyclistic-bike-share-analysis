@@ -1,6 +1,5 @@
-/*
 Data cleaning steps
-*/
+
 
 -- Removed rides where the end time occurs before the start time --
 CREATE TABLE trips_clean AS
