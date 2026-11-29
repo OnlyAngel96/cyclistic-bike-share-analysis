@@ -16,7 +16,7 @@ How do annual members and casual riders use Cyclistic bikes differently?
 
 ## Dashboard
 
-Dashboard screenshot (insert screenshot here later)
+![Cyclistic Dashboard](images/cyclistic-dashboard.png.png)
 
 ## Key Findings
 
