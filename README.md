@@ -1,2 +1,1 @@
-# cyclistic-bike-share-analysis
-Data Analysis case study examining the differences between annual members and casual riders using Cyclistic bike-share data.
+<img width="1540" height="2268" alt="image" src="https://github.com/user-attachments/assets/e1a8d9bb-887f-4e14-a940-6ee4308d7bf6" />
