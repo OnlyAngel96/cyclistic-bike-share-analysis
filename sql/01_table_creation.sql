@@ -1,10 +1,7 @@
 /*
 Cyclistic Bike-Share Analysis
-Table creation script used to store and analyze trip data in PostgreSQL. 
-This also includes any "Alter Table" queries.
-*\
-
--- Create Main Table --
+PostgreSQL table creation script
+*/
 
 CREATE TABLE trips (
     ride_id TEXT,
@@ -21,25 +18,3 @@ CREATE TABLE trips (
     end_lng NUMERIC,
     member_casual TEXT
 );
-
--- Cleaned Data Table --
-
-CREATE TABLE trips_clean AS
-SELECT *
-FROM trips
-WHERE ended_at >= started_at;
-
--- ALTERS --
-
-ALTER TABLE trips_clean
-ADD COLUMN ride_length INTERVAL;
-
-ALTER TABLE trips_clean
-ADD COLUMN weekday_name TEXT;
-
-ALTER TABLE trips_clean
-ADD COLUMN ride_month TEXT;
-
-ALTER TABLE trips_clean
-ADD COLUMN ride_year INT;
-
