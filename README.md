@@ -24,7 +24,7 @@ Interactive Tableau Dashboard:
 https://public.tableau.com/app/profile/daniel.ramirez4025/viz/Totalridesbyridertypecomplete/Dashboard2
 
 
-![Cyclistic Dashboard](images/Cyclistic-Dashboard.png)
+![Cyclistic Dashboard](images/Cylistic-Dashboard.png)
 
 
 ## Key Findings
